@@ -1,0 +1,11 @@
+This chapter demonstrates how to create server-side Python scripts to process HTML web requests
+
+Sending responses
+Handling values
+Submitting forms
+Providing text areas
+Checking boxes
+Choosing radio buttons
+Selecting options
+Uploading files
+Summary

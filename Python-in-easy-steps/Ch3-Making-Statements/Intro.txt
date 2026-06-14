@@ -1,0 +1,11 @@
+This chapter demonstrates how statements can evaluate expressions to determine the direction in which a Python program proceeds.
+
+1. Writing lists
+2. Manipulating lists
+3. Restricting lists
+4. Associating list elements
+5. Branching with if
+6. Looping while true
+7. Looping over items
+8. Breaking out of loops
+9. Summary

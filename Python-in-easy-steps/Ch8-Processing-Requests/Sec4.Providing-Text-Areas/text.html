@@ -1,0 +1,23 @@
+<!-- Providing text areas
+
+Large amounts of user-input text data can be passed from a web page to a web
+server using HTML <textarea> tags and the form POST method. This tag has no
+value attribute so a default value may not be provided. It is, therefore, useful to
+have the Python script test whether the text area has been left blank and provide
+a default value when the user has entered no text. -->
+
+<!-- Create a new HTML document containing a form with a text area field
+and a submit button -->
+<!DOCTYPE HTML>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Text Area Example</title>
+    </head>
+    <body>
+        <form method="POST" action="text.py">
+            <textarea name="Future Web" rows="5" cols="40"></textarea>
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

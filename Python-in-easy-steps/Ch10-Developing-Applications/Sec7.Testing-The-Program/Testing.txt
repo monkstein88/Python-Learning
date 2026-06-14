@@ -1,0 +1,38 @@
+Testing the program
+
+Having worked through the program plan here, the widgets needed and
+functionality required have now been added to the application – so it’s ready to
+be tested.
+
+1. Launch the application and examine its initial appearance Static text
+appears on the window title bar and on the Button widgets, the window’s
+resize button is disabled, the small Labels contain their initial ellipsis text
+values, and the “Reset” button is in its initial disabled state.
+
+2. Next, click the “Get My Lucky Numbers” Button widget – to execute all
+the statements within the pick() function A series of numbers within the
+desired range is displayed and the Button states have changed as required
+– a further series of numbers cannot be generated until the application
+has been reset.
+
+3. Make a note of the numbers generated in this first series for comparison
+later
+
+Info: No number is repeated in any series because the random module’s sample()
+      function returns a set of unique random integers.
+
+4. Click the “Reset” Button widget – to execute all the statements within
+the reset() function and see the application resume its initial appearance as
+required
+
+5. Click the “Get My Lucky Numbers” Button widget again – to execute its
+pick() function again and confirm that the new series of numbers differ
+from the first series
+
+6. Finally, restart the application and click the “Get My Lucky Numbers”
+Button widget once more – and confirm that this first series numbers are
+different to those noted in the first series when the application last ran
+
+Info: The series of generated numbers are not repeated each time the application gets
+      launched because the random generator is seeded by the current system time –
+      which is different each time the generator gets called upon.

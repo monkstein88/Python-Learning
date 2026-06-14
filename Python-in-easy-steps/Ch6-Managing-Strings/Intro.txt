@@ -1,0 +1,3 @@
+Ch.6 Managing strings
+
+This chapter demonstrates how to work with string data values and text files in Python programs.

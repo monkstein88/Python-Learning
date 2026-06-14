@@ -1,0 +1,45 @@
+Freezing the program
+
+Applications developed in the Python language can be frozen for Windows,
+Linux, and Mac systems using the PyInstaller tool, introduced here, to create a
+single standalone executable file. Apps that require the inclusion of additional
+files, such as image files, require the script file to be modified so the PyInstaller
+tool can readily locate them at their absolute address:
+
+ Save the modified file as “lucky.py” in your MyScripts folder, then open
+ a Command Prompt in that folder
+
+ Begin a command with 'pyinstaller --onefile --noconsole' to instruct PyInstaller to
+ create a single file, and to prevent the program also opening a console
+ window
+ 
+ Continue the command with '--add-binary logo.gif;.' to include the image file
+ in the single executable
+ 
+ Complete the command with the 'lucky.py' script name – so the command
+ now looks like that on the opposite page
+ 
+ > pyinstaller --onefile --noconsole --add-binary logo.gif;. lucky.py
+
+ Note: The file attribute is preceded by TWO _ underscore characters and followed by
+       TWO _ underscore characters.
+
+ When you are satisfied that the command is correct, hit Enter to create
+ the standalone executable (.exe) file
+
+ PyInstaller creates two folders named “build” and “dist” within your
+ MyScripts folder. The standalone executable file can be found in the
+ “dist” folder
+ 
+ The executable file can be distributed to other users who do not have
+ Python installed, and the program can be run from a command line or by
+ double-clicking its file icon
+
+ Note: The items following the '--add-binary' argument specify the file name (logo.gif)
+ and desired destination (. for current directory) separated by a ; semicolon
+ character. Unix systems must use a : colon character as this separator.
+
+ Tip: PyInstaller bundles a copy of all files required by the script (including the
+ Python interpreter) into one executable file. This means its requirements may
+ vary. For help and more details please refer to the PyInstaller Manual at
+ 'pyinstaller.readthedocs.io'

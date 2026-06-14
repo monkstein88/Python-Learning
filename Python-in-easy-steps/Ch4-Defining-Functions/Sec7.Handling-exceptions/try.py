@@ -1,0 +1,32 @@
+# Handling exceptions
+#
+# Sections of a Python script in which it is possible to anticipate errors, such as
+# those handling user input, can be enclosed in a 'try except' block to handle
+# “exception errors”. The statements to be executed are grouped in a 'try :' block,
+# and exceptions are passed to the ensuing 'except :' block for handling. Optionally,
+# this may be followed by a 'finally :' block containing statements to be executed
+# after exceptions have been handled.
+#
+# Python recognizes many built-in exceptions such as the NameError, which occurs
+# when a variable name is not found, the IndexError, which occurs when trying to
+# address a non-existent list index, and the ValueError, which occurs when a built-in
+# operation or function receives an argument that has an inappropriate value.
+# Each exception returns a descriptive message that can, usefully, be assigned to a
+# variable with the as keyword. This can then be used to display the nature of the
+# exception when it occurs.
+#
+
+# Start a new Python script by initializing a variable with a string value
+title = "Python In Easy Steps"
+
+# Next, add a try statement block that attempts to display the variable value – but specifies the name incorrectly
+try :
+  print(titel)
+# Now, add an except statement block to display an error message when a NameError occurs
+except NameError as msg:
+  print(msg)
+
+# Save the file in your scripts directory, then open a Command Prompt window there and run this program – 
+# to see how the error gets handled
+
+# Note: Discover more built-in exceptions online at http://docs.python.org/3/library/exceptions.html

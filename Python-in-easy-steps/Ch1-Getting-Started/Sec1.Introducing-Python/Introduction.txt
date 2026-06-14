@@ -1,0 +1,79 @@
+Introducing Python
+
+Python is a high-level (human-readable) programming language that is
+processed by the Python “interpreter” to produce results. Python includes a
+comprehensive standard library of tested code modules that can be easily
+incorporated into your own programs.
+
+The Python language was developed by Guido van Rossum in the late eighties
+and early nineties at the National Research Institute for Mathematics and
+Computer Science in the Netherlands. Python is derived from many other
+languages, including C, C++, the Unix shell and other programming languages.
+Today, Python is maintained by a core development team at the Institute,
+although Guido van Rossum still holds a vital role in directing its progress.
+
+Discover all the latest Python news online at www.python.org
+
+The basic philosophy of the Python language is readability, which makes it
+particularly well-suited for beginners in computer programming, and it can be
+summarized by these principles:
+
+• Beautiful is better than ugly.
+• Explicit is better than implicit.
+• Simple is better than complex.
+• Complex is better than complicated.
+• Readability counts.
+
+As Python is intended to be highly readable, it uses English keywords frequently
+where other languages may use punctuation. Most significantly, it uses
+indentation to group together statements into code “blocks”, whereas other
+languages may use keywords or punctuation for this purpose. For example, in
+the Pascal programming language, blocks start with the keyword begin and end
+with the keyword end , and in the C programming language, blocks are enclosed
+within curly brackets ({ } braces). Grouping blocks of statements by indentation
+is sometimes criticized by programmers familiar with languages that group by
+punctuation, but the use of indentation in Python certainly produces code that
+has an uncluttered visual layout.
+
+Programming languages that group blocks by indentation are said to adhere to
+the “offside rule” – a pun on the offside rule in soccer.
+
+Some of Python’s key distinguishing features that make it an attractive choice of
+language for the beginner include:
+
+• Python is free – is open source distributable software.
+• Python is easy to learn – has a simple language syntax.
+• Python is easy to read – is uncluttered by punctuation.
+• Python is easy to maintain – is modular for simplicity.
+• Python is “batteries included” – provides a large standard library for easy
+integration into your own programs.
+• Python is interactive – has a terminal for debugging and testing snippets of
+code.
+• Python is portable – runs on a wide variety of hardware platforms and has
+the same interface on all platforms.
+• Python is interpreted – there is no compilation required.
+• Python is high-level – has automatic memory management.
+• Python is extensible – allows the addition of low-level modules to the
+interpreter for customization.
+• Python is versatile – supports both procedure-orientated programming and
+object-orientated programming (OOP).
+• Python is flexible – can create console programs, windowed GUI (Graphical
+User Interface) applications, and CGI (Common Gateway Interface) scripts
+to process web data.
+
+Info: Python is named after the British television comedy series “Monty Python’s
+      Flying Circus” – you may encounter references to this in the Python
+      documentation.
+
+As development of Python continues, newer versions are released as with most
+software. Currently, the final 2.7 version is out, with a statement of extended
+support for this end-of-life release. The 2.x branch will see no new major
+releases after that.
+
+The 3.x branch is under active development and has already seen several stable
+releases. This means that all recent standard library improvements, for example,
+are only available in Python 3.x. This book describes and demonstrates features
+of the present and the future of Python with the latest 3.x version.
+
+Note: Python 3.x is not backward compatible with Python 2.7.
+

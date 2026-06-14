@@ -1,0 +1,38 @@
+Installing Python on Windows
+
+Before you can begin programming in the Python language you need to install
+the Python interpreter on your computer, and the standard library of tested code
+modules that comes along with it. This is available online as a free download
+from the Python website at https://python.org/downloads. For Windows users
+there are installers available in both 32-bit and 64-bit versions:
+
+Info: Installers for macOS/Mac OS X in 32-bit and 64-bit versions are available at
+      python.org/downloads
+
+1. Launch a web browser, then navigate to python.org/downloads and
+download the appropriate installer for your system – in this example it’s
+a file named “python-3.7.0.exe”
+2. When the download completes, run the installer and check the “Add
+Python 3.7 to PATH” option
+3. Next, click the “Customize installation” option
+4. Check all “Optional Features” options, then click Next
+
+Note: Be sure to check the option to install “pip” so you can easily install Python
+      packages later.
+
+5. Now, change the lengthy suggested installation location to a more simple
+location of “C:\Python37”
+
+Note: Accept the suggested features in the Advanced Options dialog – as illustrated here
+
+6. Click on Install to begin copying files onto your PC, then click the Close
+button to complete the installation
+
+7. To confirm Python is now available, launch a Command Prompt window
+(run cmd.exe) and precisely enter the command python -V – the Python
+interpreter should respond with its version number
+
+Note: The letter V in the command must be uppercase. Ensure the command responds
+      with the version number before proceeding to the examples in this book.
+
+      

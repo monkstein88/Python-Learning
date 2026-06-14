@@ -1,0 +1,40 @@
+Installing Python on Linux
+
+Linux distributions will, typically, include Python but generally have the 2.7
+version as their default. For development on the 3.x branch of Python releases
+you will probably have to install the latest release alongside the default version.
+
+Note: Consult your Linux distro’s documentation for further help on installing Python.
+
+1. Launch a terminal window and precisely enter this command to reveal
+the installed default Python version python -V
+
+2. Next, precisely enter this command to reveal the default version of a
+Python 3.x branch, if any is installed python3 -V
+
+3. Now, launch your Linux system’s package manager to see if a later
+Python version is available for installation – for example use the
+Software Center on Ubuntu systems
+
+Note: Don’t remove the default 2.7 version of Python from your system in case some
+applications depend upon it.
+
+4. Search for “python” in the package manager to see what Python versions
+and components are installed, or if later versions are available for
+installation
+
+5. Finally, install the latest version of the Python 3.x branch for Linux – in
+this case it’s Python 3.5
+
+6. To confirm the latest version of Python is now available on your
+computer launch a Terminal window and precisely enter this explicit
+command python3 -V
+
+Tip: You may also, optionally, install IDLE for Python 3.5, but this is not an absolute
+     requirement as the Python programming examples in this book are all created in
+     a plain text editor such as Nano.
+
+Info: You can now use the command python3 to have that version of the Python
+      interpreter process your programs.
+
+      
